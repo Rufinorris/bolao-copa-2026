@@ -4,6 +4,7 @@
 const FOTOS = {
   "ZIDANE": 'https://cdn.jsdelivr.net/gh/Rufinorris/bolao-copa-2026@master/fotos/ZIDANE.jpg',
   "MANDI": 'https://cdn.jsdelivr.net/gh/Rufinorris/bolao-copa-2026@master/fotos/MANDI.jpg',
+  "ABADA": 'https://cdn.jsdelivr.net/gh/Rufinorris/bolao-copa-2026@master/fotos/ABADA.jpg',
   "BELAID": 'https://cdn.jsdelivr.net/gh/Rufinorris/bolao-copa-2026@master/fotos/BELAID.jpg',
   "HADJAM": 'https://cdn.jsdelivr.net/gh/Rufinorris/bolao-copa-2026@master/fotos/HADJAM.jpg',
   "CHERGUI": 'https://cdn.jsdelivr.net/gh/Rufinorris/bolao-copa-2026@master/fotos/CHERGUI.jpg',
