@@ -549,6 +549,7 @@ const FOTOS = {
   "NDOYE": 'https://cdn.jsdelivr.net/gh/Rufinorris/bolao-copa-2026@master/fotos/NDOYE.jpg',
   "FASSNACHT": 'https://cdn.jsdelivr.net/gh/Rufinorris/bolao-copa-2026@master/fotos/FASSNACHT.jpg',
   "OKAFOR": 'https://cdn.jsdelivr.net/gh/Rufinorris/bolao-copa-2026@master/fotos/OKAFOR.jpg',
+  "AMDOUNI": 'https://cdn.jsdelivr.net/gh/Rufinorris/bolao-copa-2026@master/fotos/AMDOUNI.jpg',
   "ITTEN": 'https://cdn.jsdelivr.net/gh/Rufinorris/bolao-copa-2026@master/fotos/ITTEN.jpg',
   "FREESE": 'https://cdn.jsdelivr.net/gh/Rufinorris/bolao-copa-2026@master/fotos/FREESE.jpg',
   "DEST": 'https://cdn.jsdelivr.net/gh/Rufinorris/bolao-copa-2026@master/fotos/DEST.jpg',
