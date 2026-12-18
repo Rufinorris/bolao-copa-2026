@@ -109,6 +109,7 @@ const FOTOS = {
   "LUKEBAKIO": 'https://cdn.jsdelivr.net/gh/Rufinorris/bolao-copa-2026@master/fotos/LUKEBAKIO.jpg',
   "VASILJ": 'https://cdn.jsdelivr.net/gh/Rufinorris/bolao-copa-2026@master/fotos/VASILJ.jpg',
   "HADŽIKADUNIĆ": 'https://cdn.jsdelivr.net/gh/Rufinorris/bolao-copa-2026@master/fotos/HADZIKADUNIC.jpg',
+  "MUHAREMOVIĆ": 'https://cdn.jsdelivr.net/gh/Rufinorris/bolao-copa-2026@master/fotos/MUHAREMOVIC.jpg',
   "KOLAŠINAC": 'https://cdn.jsdelivr.net/gh/Rufinorris/bolao-copa-2026@master/fotos/KOLASINAC.jpg',
   "DEDIĆ": 'https://cdn.jsdelivr.net/gh/Rufinorris/bolao-copa-2026@master/fotos/DEDIC.jpg',
   "KATIĆ": 'https://cdn.jsdelivr.net/gh/Rufinorris/bolao-copa-2026@master/fotos/KATIC.jpg',
